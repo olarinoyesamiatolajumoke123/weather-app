@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Now</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+    <header class="topbar">
+      <div class="logo">
+        <img src="assets/images/logo.svg" alt="Weather App Logo">
+      </div>
+      <button class="units-btn">⚙ Units ▾</button>
+    </header>
+
+    <h1 class="tagline">How's the sky looking today?</h1>
+
+    <div class="search-bar">
+      <input type="text" id="cityInput" placeholder="Search for a place...">
+      <button id="searchBtn">Search</button>
+    </div>
+
+    <p id="statusMessage" class="status-message"></p>
+
+    <div class="main-grid hidden" id="mainGrid">
+      <div class="left-column">
+        <div class="current-weather" id="currentWeather">
+          <div class="location-info">
+            <h2 id="cityName">--</h2>
+            <p id="dateNow">--</p>
+          </div>
+          <div class="temp-display">
+            <img id="weatherIcon" class="weather-icon" src="" alt="weather icon">
+            <span class="temp" id="temp">--°</span>
+          </div>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-box">
+            <p class="stat-label">Feels Like</p>
+            <p class="stat-value" id="feelsLike">--°</p>
+          </div>
+          <div class="stat-box">
+            <p class="stat-label">Humidity</p>
+            <p class="stat-value" id="humidity">--%</p>
+          </div>
+          <div class="stat-box">
+            <p class="stat-label">Wind</p>
+            <p class="stat-value" id="wind">-- km/h</p>
+          </div>
+          <div class="stat-box">
+            <p class="stat-label">Precipitation</p>
+            <p class="stat-value" id="precip">-- mm</p>
+          </div>
+        </div>
+
+        <div class="daily-forecast">
+          <h3>Daily forecast</h3>
+          <div class="daily-cards" id="dailyCards">
+            <!-- JS injects day cards here -->
+          </div>
+        </div>
+      </div>
+
+      <div class="right-column">
+        <div class="hourly-header">
+          <h3>Hourly forecast</h3>
+          <select id="dayFilter">
+            <option value="today">Today</option>
+          </select>
+        </div>
+        <div class="hourly-list" id="hourlyList">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">Samiat Olarinoye</a>.
+</body>
+</html>
